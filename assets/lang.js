@@ -211,7 +211,7 @@
     cert_5_date: `Natiu`,
     cert_6_name: `Italià`,
     cert_6_entity: `En aprenentatge`,
-    cert_6_date: `Nivell A1`
+    cert_6_date: `Nivell A2`
   };
 
   const IT = {
@@ -399,7 +399,7 @@
     cert_5_date: `Madrelingua`,
     cert_6_name: `Italiano`,
     cert_6_entity: `In apprendimento`,
-    cert_6_date: `Livello A1`
+    cert_6_date: `Livello A2`
   };
 
   function apply(lang) {
