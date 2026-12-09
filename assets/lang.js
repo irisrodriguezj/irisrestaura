@@ -414,7 +414,8 @@
     // Enllaços que canvien de destí segons l'idioma (p. ex. el CV en PDF)
     document.querySelectorAll('[data-href-ca]').forEach((el) => {
       if (el.dataset.hrefEs === undefined) el.dataset.hrefEs = el.getAttribute('href');
-      el.setAttribute('href', lang === 'ca' ? el.getAttribute('data-href-ca') : el.dataset.hrefEs);
+      const alt = el.getAttribute('data-href-' + lang);
+      el.setAttribute('href', alt || el.dataset.hrefEs);
     });
     document.querySelectorAll('.lang-btn').forEach((b) => {
       b.classList.toggle('is-active', b.dataset.lang === lang);
